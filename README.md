@@ -1,12 +1,20 @@
-# SmartMacro for SimHub
+# SmartMacro for SimHub — create macros directly in SimHub
 
-**Button macro multiplier with stand-config snapshot/restore and macro slot cycling.**
+[![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/simrace)
+
+**Build your macros directly in SimHub and trigger them straight from your Control Mapper functions** — one press fires a whole sequence of car adjustments.
 
 SmartMacro is a SimHub plugin that lets you press a single button on your wheel and have it execute a configurable sequence of virtual button or keyboard presses — perfect for compound car adjustments like "shift brake bias back 4 clicks + ABS down 3 clicks + TC up 3 clicks for a slow corner" with one tap.
 
 ---
 
 ## Features
+
+### 🆕 Trigger from your SimHub Control Mapper functions
+- Bind a macro to a **Control Mapper role by name** (e.g. "F1 DRY ENTRY") — pick it from a dropdown, no button-hunting
+- **Fn-latch combos fire straight from the wheel** (e.g. `FN10 + button`): SmartMacro reproduces SimHub's Fn latch, so your combos work **even beyond vJoy's 128-button limit**
+- **Multi-wheel** — the same role fires the macro from any wheel that maps it, each with its own Fn buttons
+- Or bind each macro as a native SimHub action (`SmartMacro.Macro1.Fire`, …) directly in Control Mapper
 
 ### 🎯 Multi-step macros
 - Define a sequence of vJoy button presses (or keyboard keys) on a single trigger
@@ -94,3 +102,7 @@ All Rights Reserved. The binary is provided as-is for personal use. Redistributi
 ## Support
 
 Open an issue on this repo for bug reports or feature suggestions.
+
+If SmartMacro saves you time on the wheel, you can support development here:
+
+[![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/simrace)
